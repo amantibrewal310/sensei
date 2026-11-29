@@ -33,3 +33,10 @@ next-env.d.ts
 
 # sdd scratch
 .superpowers/
+
+# /brag writes its plan, frames and rendered video here
+brag-output*/
+
+# The full /brag skill bundles 16 MB of music and sound effects, which stays
+# out of the history. /brag-slim is checked in and needs none of it.
+/.claude/skills/brag/

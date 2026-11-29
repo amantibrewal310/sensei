@@ -19,6 +19,17 @@ is the honest version: a nine-page outline planned from the words "rate limiting
 board drawn beat by beat while the voice explains it, and the code pane typing out `allow()`
 beside the diagram it implements.
 
+### Launch video
+
+[![The launch video's last beat: a draw-panel block with no coordinates in it, beside the flow lib/render.ts drew from it](docs/launch.jpg)](https://github.com/amantibrewal310/sensei/releases/download/launch-video/sensei-launch.mp4)
+
+[Twenty-three seconds, with music.](https://github.com/amantibrewal310/sensei/releases/download/launch-video/sensei-launch.mp4)
+Nobody redrew the board for it. Its shapes come from running `lib/layout.ts` and `lib/render.ts` on
+real blocks and exporting tldraw's own SVG for each one. It was made with the `/brag` skill and
+[Hyperframes](https://hyperframes.heygen.com/); `.claude/skills/brag-slim` is the lighter version
+of that skill, checked in here. Music is "Happy Beats / Business Moves Vol. 12" by Sascha Ende
+([ende.app](https://ende.app/en)), CC BY 4.0.
+
 ## What makes it interesting
 
 **The model never picks a pixel.** Everything that broke about earlier versions — diagrams drawn on
