@@ -7,3 +7,7 @@ package-lock.json
 # committed, makes `format:check` disagree between a laptop and CI — which is
 # exactly how this file's absence turned CI red.
 docs/plans
+
+# Vendored skills, kept byte-for-byte as their authors ship them so an update is
+# a clean replace rather than a diff against our formatting.
+.claude/skills
