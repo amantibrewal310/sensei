@@ -30,6 +30,15 @@ real blocks and exporting tldraw's own SVG for each one. It was made with the `/
 of that skill, checked in here. Music is "Happy Beats / Business Moves Vol. 12" by Sascha Ende
 ([ende.app](https://ende.app/en)), CC BY 4.0.
 
+### RAG teaser
+
+[![A RAG lesson's board: the indexing path and the query path as two panels, beside the retrieve() code card](docs/rag-teaser.jpg)](https://github.com/amantibrewal310/sensei/releases/download/rag-teaser/sensei-rag-teaser.mp4)
+
+[Eighteen seconds on how RAG works.](https://github.com/amantibrewal310/sensei/releases/download/rag-teaser/sensei-rag-teaser.mp4)
+The board draws the indexing path, then the query path, while the caption explains each step, and
+`retrieve()` types out in four lines. Made the same way as the launch video. Music is "Happy Beats /
+Business Moves Vol. 10" by Sascha Ende ([ende.app](https://ende.app/en)), CC BY 4.0.
+
 ## What makes it interesting
 
 **The model never picks a pixel.** Everything that broke about earlier versions — diagrams drawn on
